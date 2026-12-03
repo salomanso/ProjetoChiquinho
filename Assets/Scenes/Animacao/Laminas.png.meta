@@ -1,0 +1,668 @@
+fileFormatVersion: 2
+guid: 5ab18f1f41e5d5e48b18cdaec802f199
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8140961443236697233
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_0"
+  - first:
+      213: 2318707262899947328
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_1"
+  - first:
+      213: 5534411163506870953
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_2"
+  - first:
+      213: 9129285415776679483
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_3"
+  - first:
+      213: 3786028649161660435
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_4"
+  - first:
+      213: 2086738912828842196
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_5"
+  - first:
+      213: 6767233820919632338
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_6"
+  - first:
+      213: 6304056504063337500
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_7"
+  - first:
+      213: 1693442618121518489
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_8"
+  - first:
+      213: -2360068913281281870
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_9"
+  - first:
+      213: -1016066533438687795
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_10"
+  - first:
+      213: -1792329906866504019
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_11"
+  - first:
+      213: -2245930468167295422
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_12"
+  - first:
+      213: -848380431831639295
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_13"
+  - first:
+      213: 6412452514747509924
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_14"
+  - first:
+      213: -2231611714220955947
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_15"
+  - first:
+      213: -4948130186382034234
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_16"
+  - first:
+      213: -193250661177430289
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_17"
+  - first:
+      213: 8283682872494167184
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_18"
+  - first:
+      213: -3098631647839993795
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_19"
+  - first:
+      213: 8274710802421479439
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_20"
+  - first:
+      213: 1415156229257979462
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_21"
+  - first:
+      213: 7463193563713721676
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_22"
+  - first:
+      213: -3344112395491296580
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_23"
+  - first:
+      213: -3378903873401094443
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_24"
+  - first:
+      213: 7557903933946657445
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_25"
+  - first:
+      213: 7628042785301744532
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_26"
+  - first:
+      213: -6882347756393423319
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_27"
+  - first:
+      213: 4684701244384366095
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_28"
+  - first:
+      213: -321102478236689741
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_29"
+  - first:
+      213: -7385487158368341841
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_30"
+  - first:
+      213: -9072685652580974081
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_31"
+  - first:
+      213: 4484591480403100094
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_32"
+  - first:
+      213: -2498803784591420030
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_33"
+  - first:
+      213: -3798893295437374066
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_34"
+  - first:
+      213: -4483881218127751542
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_35"
+  - first:
+      213: -8998203297673173288
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_36"
+  - first:
+      213: -1043358374297612500
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_37"
+  - first:
+      213: -706461207432625367
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_38"
+  - first:
+      213: -39857961682738701
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_39"
+  - first:
+      213: -3704019882071179398
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_40"
+  - first:
+      213: 5311371013248822241
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_41"
+  - first:
+      213: 7049245170448824989
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_42"
+  - first:
+      213: 2887387064673096299
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_43"
+  - first:
+      213: 803476428717747258
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_44"
+  - first:
+      213: -6516564688843070825
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_45"
+  - first:
+      213: -5889718159444758429
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_46"
+  - first:
+      213: 6558524709941679484
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_47"
+  - first:
+      213: 5257792012568823002
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_48"
+  - first:
+      213: 4245928629306852671
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_49"
+  - first:
+      213: 3538975864643669120
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_50"
+  - first:
+      213: 3686882574764992368
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_51"
+  - first:
+      213: -3874019448223146983
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_52"
+  - first:
+      213: -6488562373245183361
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_53"
+  - first:
+      213: -7648104056991289989
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_54"
+  - first:
+      213: 8443006906142559168
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_55"
+  - first:
+      213: 7754706562840103649
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_56"
+  - first:
+      213: 8189668822120812172
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_57"
+  - first:
+      213: 3771780093848984465
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_58"
+  - first:
+      213: -2366861854981854971
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_59"
+  - first:
+      213: 5798353675485343721
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_60"
+  - first:
+      213: 1174619949312905280
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_61"
+  - first:
+      213: -1358241604831761695
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_62"
+  - first:
+      213: -8144090055662240705
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_63"
+  - first:
+      213: 7858194803013938184
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_64"
+  - first:
+      213: 307066682341123568
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_65"
+  - first:
+      213: -2121891138660338991
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_66"
+  - first:
+      213: -6309452702465636869
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_67"
+  - first:
+      213: 6936466922051084560
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_68"
+  - first:
+      213: -684641730240576030
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_69"
+  - first:
+      213: 2888634543969890436
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_70"
+  - first:
+      213: 3115391209916531969
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_71"
+  - first:
+      213: -4942773814081877515
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_72"
+  - first:
+      213: 5226332804681690085
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_73"
+  - first:
+      213: -6609050226107558514
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_74"
+  - first:
+      213: 2994025278885522248
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_75"
+  - first:
+      213: 7834775398559993917
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_76"
+  - first:
+      213: -6762523091381934932
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_77"
+  - first:
+      213: 7533882563996862298
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_78"
+  - first:
+      213: 3884157132804447731
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_79"
+  - first:
+      213: 9185006259238948027
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_80"
+  - first:
+      213: 5677536255394088825
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_81"
+  - first:
+      213: -2349955330738472714
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_82"
+  - first:
+      213: 8911478715272843934
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_83"
+  - first:
+      213: -2603161566687100332
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_84"
+  - first:
+      213: 1513086295311044206
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_85"
+  - first:
+      213: 6306716453897808823
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_86"
+  - first:
+      213: -5708024047531307864
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_87"
+  - first:
+      213: 1447864886371630179
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_88"
+  - first:
+      213: 3135809817371789147
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_89"
+  - first:
+      213: 8283829375100285270
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_90"
+  - first:
+      213: -1610863954545233073
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_91"
+  - first:
+      213: 388499285151288407
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_92"
+  - first:
+      213: 7131115908909546117
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_93"
+  - first:
+      213: -4890085081226041841
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_94"
+  - first:
+      213: 3073035211919502516
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_95"
+  - first:
+      213: 7821255873404813901
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_96"
+  - first:
+      213: -6903793388278212123
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_97"
+  - first:
+      213: 5789752094132142338
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_98"
+  - first:
+      213: -689611688823939275
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_99"
+  - first:
+      213: -3263511629097725310
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_100"
+  - first:
+      213: 5523157740895361424
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_101"
+  - first:
+      213: 4116409454440784018
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_102"
+  - first:
+      213: 7352019921204598317
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_103"
+  - first:
+      213: 1340238751848902014
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_104"
+  - first:
+      213: 4353179469019591233
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_105"
+  - first:
+      213: 6708030760016246380
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_106"
+  - first:
+      213: 4430630203164768399
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_107"
+  - first:
+      213: 39504457511264331
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_108"
+  - first:
+      213: -7472743683755201332
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_109"
+  - first:
+      213: -4784581155427771031
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_110"
+  - first:
+      213: -1893761739059062821
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_111"
+  - first:
+      213: -8525868457674712333
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_112"
+  - first:
+      213: -3467286940066447441
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_113"
+  - first:
+      213: -7705848938839679078
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_114"
+  - first:
+      213: 3409069264078105749
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_115"
+  - first:
+      213: -3660454929786940503
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_116"
+  - first:
+      213: 1900444193979552795
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_117"
+  - first:
+      213: 1745618014501758856
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_118"
+  - first:
+      213: -7820307167153298277
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_119"
+  - first:
+      213: -698577680954191642
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_120"
+  - first:
+      213: -9203801656655003338
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_121"
+  - first:
+      213: 8141213247469969063
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_122"
+  - first:
+      213: -6733017020184246770
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_123"
+  - first:
+      213: -7717384709830305669
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_124"
+  - first:
+      213: -7487198112315405687
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_125"
+  - first:
+      213: 3798458203580326728
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_126"
+  - first:
+      213: 746603692273585425
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_127"
+  - first:
+      213: 3228905751946564341
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_128"
+  - first:
+      213: 3263349715004326504
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_129"
+  - first:
+      213: 3848591663633625746
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_130"
+  - first:
+      213: 592024010335426238
+    second: "Sprite de L\xE2mina Roxa em Anima\xE7\xE3o_131"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Laminas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b214222b010c7c48b742d59785a2818
+      internalID: 1233698290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laminas_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b416237f19905f4f91c32abdc03ed1e
+      internalID: 1855310700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laminas_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e78709b16af62b4fa2a574e1dba94eb
+      internalID: -353952671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laminas_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8587687d0b8fb244bcce852c69da88e
+      internalID: 1670693302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laminas_4
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f5b62ee6a20e94e96fc6077544be3c
+      internalID: 301018831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Laminas_5
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b17d285c4d499e41b7738f874b7788c
+      internalID: -195475057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 69e26bf76322041459f6929c34d5007a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Laminas_0: 1233698290
+      Laminas_1: 1855310700
+      Laminas_2: -353952671
+      Laminas_3: 1670693302
+      Laminas_4: 301018831
+      Laminas_5: -195475057
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 03b7d99cddd24a74b9043faf354efede
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7134873579089194912
+    second: Fragmento de Pneu Luminoso em Pixel Art_0
+  - first:
+      213: 7561340173074724995
+    second: Fragmento de Pneu Luminoso em Pixel Art_1
+  - first:
+      213: -3223573466988163375
+    second: Fragmento de Pneu Luminoso em Pixel Art_2
+  - first:
+      213: -4877030419159014907
+    second: Fragmento de Pneu Luminoso em Pixel Art_3
+  - first:
+      213: -5037370286653729017
+    second: Fragmento de Pneu Luminoso em Pixel Art_4
+  - first:
+      213: -2277151515809747937
+    second: Fragmento de Pneu Luminoso em Pixel Art_5
+  - first:
+      213: -701643050721285108
+    second: Fragmento de Pneu Luminoso em Pixel Art_6
+  - first:
+      213: -1296159272115345638
+    second: Fragmento de Pneu Luminoso em Pixel Art_7
+  - first:
+      213: 7291577619811031123
+    second: Fragmento de Pneu Luminoso em Pixel Art_8
+  - first:
+      213: -4908532876224878126
+    second: Fragmento de Pneu Luminoso em Pixel Art_9
+  - first:
+      213: 6570391830527984579
+    second: Fragmento de Pneu Luminoso em Pixel Art_10
+  - first:
+      213: -992966674111804543
+    second: Fragmento de Pneu Luminoso em Pixel Art_11
+  - first:
+      213: -8576879462324211870
+    second: Fragmento de Pneu Luminoso em Pixel Art_12
+  - first:
+      213: -1537373436042623200
+    second: Fragmento de Pneu Luminoso em Pixel Art_13
+  - first:
+      213: 5110396084064410295
+    second: Fragmento de Pneu Luminoso em Pixel Art_14
+  - first:
+      213: -2234608381015250407
+    second: Fragmento de Pneu Luminoso em Pixel Art_15
+  - first:
+      213: -6892217215905571295
+    second: Fragmento de Pneu Luminoso em Pixel Art_16
+  - first:
+      213: -7445327930504705146
+    second: Fragmento de Pneu Luminoso em Pixel Art_17
+  - first:
+      213: -6702107147766766059
+    second: Fragmento de Pneu Luminoso em Pixel Art_18
+  - first:
+      213: 7491713130806397352
+    second: Fragmento de Pneu Luminoso em Pixel Art_19
+  - first:
+      213: -7140513401661984637
+    second: Fragmento de Pneu Luminoso em Pixel Art_20
+  - first:
+      213: 8836361169181140102
+    second: Fragmento de Pneu Luminoso em Pixel Art_21
+  - first:
+      213: -8850535537076606140
+    second: Fragmento de Pneu Luminoso em Pixel Art_22
+  - first:
+      213: 2468012336579024703
+    second: Fragmento de Pneu Luminoso em Pixel Art_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1259
+        height: 1004
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06091113846dbfc90800000000000000
+      internalID: -7134873579089194912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 991
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388720263d64fe860800000000000000
+      internalID: 7561340173074724995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 774
+        width: 39
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1decbc0d2019343d0800000000000000
+      internalID: -3223573466988163375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 727
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502a0436cae415cb0800000000000000
+      internalID: -4877030419159014907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 428
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70795e5d96aa71ab0800000000000000
+      internalID: -5037370286653729017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 479
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cea60e2cee560e0800000000000000
+      internalID: -2277151515809747937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 431
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce2a2ec534346f0800000000000000
+      internalID: -701643050721285108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 567
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176c35620e130ee0800000000000000
+      internalID: -1296159272115345638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 515
+        width: 71
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35856097633e03560800000000000000
+      internalID: 7291577619811031123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 423
+        width: 178
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d92a480b5361ebb0800000000000000
+      internalID: -4908532876224878126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 403
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3cfb5fe88be2b50800000000000000
+      internalID: 6570391830527984579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 375
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bc3c322164832f0800000000000000
+      internalID: -992966674111804543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 381
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f62de329dc8f880800000000000000
+      internalID: -8576879462324211870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 49
+        width: 163
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027ce8951072aaae0800000000000000
+      internalID: -1537373436042623200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 312
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bad4349926cbe640800000000000000
+      internalID: 5110396084064410295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 61
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa97554831df0e0800000000000000
+      internalID: -2234608381015250407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 66
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12edd1b65fce950a0800000000000000
+      internalID: -6892217215905571295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 32
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b09f9b1b1eca890800000000000000
+      internalID: -7445327930504705146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 31
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51661c2fe055df2a0800000000000000
+      internalID: -6702107147766766059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 52
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a948d05669e7f760800000000000000
+      internalID: 7491713130806397352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_20
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380750ca4ecc7ec90800000000000000
+      internalID: -7140513401661984637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_21
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 17
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684e8149aaf01aa70800000000000000
+      internalID: 8836361169181140102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_22
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 8
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44be39832d49c2580800000000000000
+      internalID: -8850535537076606140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fragmento de Pneu Luminoso em Pixel Art_23
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37131fd424204220800000000000000
+      internalID: 2468012336579024703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fragmento de Pneu Luminoso em Pixel Art_0: -7134873579089194912
+      Fragmento de Pneu Luminoso em Pixel Art_1: 7561340173074724995
+      Fragmento de Pneu Luminoso em Pixel Art_10: 6570391830527984579
+      Fragmento de Pneu Luminoso em Pixel Art_11: -992966674111804543
+      Fragmento de Pneu Luminoso em Pixel Art_12: -8576879462324211870
+      Fragmento de Pneu Luminoso em Pixel Art_13: -1537373436042623200
+      Fragmento de Pneu Luminoso em Pixel Art_14: 5110396084064410295
+      Fragmento de Pneu Luminoso em Pixel Art_15: -2234608381015250407
+      Fragmento de Pneu Luminoso em Pixel Art_16: -6892217215905571295
+      Fragmento de Pneu Luminoso em Pixel Art_17: -7445327930504705146
+      Fragmento de Pneu Luminoso em Pixel Art_18: -6702107147766766059
+      Fragmento de Pneu Luminoso em Pixel Art_19: 7491713130806397352
+      Fragmento de Pneu Luminoso em Pixel Art_2: -3223573466988163375
+      Fragmento de Pneu Luminoso em Pixel Art_20: -7140513401661984637
+      Fragmento de Pneu Luminoso em Pixel Art_21: 8836361169181140102
+      Fragmento de Pneu Luminoso em Pixel Art_22: -8850535537076606140
+      Fragmento de Pneu Luminoso em Pixel Art_23: 2468012336579024703
+      Fragmento de Pneu Luminoso em Pixel Art_3: -4877030419159014907
+      Fragmento de Pneu Luminoso em Pixel Art_4: -5037370286653729017
+      Fragmento de Pneu Luminoso em Pixel Art_5: -2277151515809747937
+      Fragmento de Pneu Luminoso em Pixel Art_6: -701643050721285108
+      Fragmento de Pneu Luminoso em Pixel Art_7: -1296159272115345638
+      Fragmento de Pneu Luminoso em Pixel Art_8: 7291577619811031123
+      Fragmento de Pneu Luminoso em Pixel Art_9: -4908532876224878126
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

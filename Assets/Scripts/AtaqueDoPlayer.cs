@@ -14,6 +14,13 @@ public class AtaqueDoPlayer : MonoBehaviour
     private int direcao = 1;
     private float proximoAtaque = 0f;
 
+    private Animator animator;
+
+    void Start()
+    {
+        animator = GetComponent<Animator>();
+    }
+
     void Update()
     {
         Keyboard teclado = Keyboard.current;
@@ -70,6 +77,12 @@ public class AtaqueDoPlayer : MonoBehaviour
                 this
             );
             return;
+        }
+
+        // Aciona a animação de ataque.
+        if (animator != null)
+        {
+            animator.SetTrigger("Atirar");
         }
 
         GameObject novoProjetil = Instantiate(

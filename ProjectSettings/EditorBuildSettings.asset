@@ -9,10 +9,16 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Menu_Principal.unity
+    guid: b46edbbd08a5da528b6ee22bae8da2a0
+  - enabled: 1
     path: Assets/Fase1.unity
     guid: b036c60673f2c87418395d9915089abd
-  - enabled: 1
+  - enabled: 0
     path: Assets/Fase2.unity
     guid: 761f9fb839641204c8fcec15987eee05
+  - enabled: 1
+    path: Assets/Scenes/Fase2.unity
+    guid: 53f9b125863cfef43b1f086cd769abc0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
