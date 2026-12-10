@@ -1,18 +1,23 @@
 
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SistemaDeVidas : MonoBehaviour
 {
-    [Header("Configuração")]
+    [Header("Configuração das Vidas")]
     public int vidasMaximas = 3;
-
     private int vidasAtuais;
+
+    [Header("HUD de Corações")]
+    public GameObject[] coracoes;
 
     [Header("Respawn")]
     public float tempoRespawn = 1f;
-
     public Vector2 distanciaRespawn = new Vector2(0f, 1.5f);
+
+    [Header("Game Over")]
+    public GameObject painelGameOver;
 
     private bool processandoMorte = false;
 
@@ -30,13 +35,15 @@ public class SistemaDeVidas : MonoBehaviour
         movimento = GetComponent<PlayerMovement>();
         ataque = GetComponent<AtaqueDoPlayer>();
 
-        Debug.Log("Vidas iniciais: " + vidasAtuais);
+        if (painelGameOver != null)
+            painelGameOver.SetActive(false);
+
+        AtualizarHUD();
     }
 
     public void ReceberDano()
     {
-        if (processandoMorte)
-            return;
+        if (processandoMorte) return;
 
         StartCoroutine(PerderVida());
     }
@@ -45,15 +52,18 @@ public class SistemaDeVidas : MonoBehaviour
     {
         processandoMorte = true;
 
-        // Guarda a posição onde o jogador morreu.
         Vector3 posicaoMorte = transform.position;
 
-        // Remove uma vida.
         vidasAtuais--;
 
         Debug.Log("Vidas restantes: " + vidasAtuais);
 
-        // Para o personagem.
+        // SOM DE DANO
+        if (GerenciadorAudio.Instance != null)
+            GerenciadorAudio.Instance.TocarDano();
+
+        AtualizarHUD();
+
         if (movimento != null)
             movimento.enabled = false;
 
@@ -69,51 +79,60 @@ public class SistemaDeVidas : MonoBehaviour
         if (colisor != null)
             colisor.enabled = false;
 
-        // Verifica se acabaram as vidas.
         if (vidasAtuais <= 0)
         {
             GameOver();
             yield break;
         }
 
-        Debug.Log("Respawn em andamento...");
-
-        // Aguarda antes de reaparecer.
         yield return new WaitForSeconds(tempoRespawn);
 
-        // Reaparece próximo de onde morreu.
         transform.position = posicaoMorte +
-            new Vector3(
-                distanciaRespawn.x,
-                distanciaRespawn.y,
-                0f
-            );
+            new Vector3(distanciaRespawn.x, distanciaRespawn.y, 0f);
 
-        // Reativa a física e o colisor.
         if (rb != null)
             rb.simulated = true;
 
         if (colisor != null)
             colisor.enabled = true;
 
-        // Devolve o controle ao jogador.
         if (movimento != null)
             movimento.enabled = true;
 
         if (ataque != null)
             ataque.enabled = true;
 
-        Debug.Log("Jogador renasceu! Vidas: " + vidasAtuais);
-
         processandoMorte = false;
+    }
+
+    void AtualizarHUD()
+    {
+        if (coracoes == null) return;
+
+        for (int i = 0; i < coracoes.Length; i++)
+        {
+            if (coracoes[i] != null)
+                coracoes[i].SetActive(i < vidasAtuais);
+        }
     }
 
     void GameOver()
     {
         Debug.Log("GAME OVER!");
 
-        // O jogador não poderá mais se movimentar.
-        // Posteriormente adicionaremos a tela de Game Over.
+        if (painelGameOver != null)
+            painelGameOver.SetActive(true);
+
+        Time.timeScale = 0f;
+    }
+
+    public void ReiniciarFase()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
     }
 
     public int ConsultarVidas()

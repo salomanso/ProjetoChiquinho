@@ -1,0 +1,1562 @@
+fileFormatVersion: 2
+guid: 98bc9f9827f752a49a6985a71cf76976
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -674768521940639624
+    second: Game Over em Pixel Art Retro_0
+  - first:
+      213: -4744619563533766498
+    second: Game Over em Pixel Art Retro_1
+  - first:
+      213: -133432035984978157
+    second: Game Over em Pixel Art Retro_2
+  - first:
+      213: 3078049943880322618
+    second: Game Over em Pixel Art Retro_3
+  - first:
+      213: 3500843517717413679
+    second: Game Over em Pixel Art Retro_4
+  - first:
+      213: -4038228130020756902
+    second: Game Over em Pixel Art Retro_5
+  - first:
+      213: -4984699667376448630
+    second: Game Over em Pixel Art Retro_6
+  - first:
+      213: -2237350844977317088
+    second: Game Over em Pixel Art Retro_7
+  - first:
+      213: -7082197057759754171
+    second: Game Over em Pixel Art Retro_8
+  - first:
+      213: -2725456704055095446
+    second: Game Over em Pixel Art Retro_9
+  - first:
+      213: -2773827183190259273
+    second: Game Over em Pixel Art Retro_10
+  - first:
+      213: -8249084088059669385
+    second: Game Over em Pixel Art Retro_11
+  - first:
+      213: 7543307263025864289
+    second: Game Over em Pixel Art Retro_12
+  - first:
+      213: 5035354950711035061
+    second: Game Over em Pixel Art Retro_13
+  - first:
+      213: 8505194824521492351
+    second: Game Over em Pixel Art Retro_14
+  - first:
+      213: 5106548106912236382
+    second: Game Over em Pixel Art Retro_15
+  - first:
+      213: 2775496161715042964
+    second: Game Over em Pixel Art Retro_16
+  - first:
+      213: 1690811715260858922
+    second: Game Over em Pixel Art Retro_17
+  - first:
+      213: -6732783724793865232
+    second: Game Over em Pixel Art Retro_18
+  - first:
+      213: -3564686896109889386
+    second: Game Over em Pixel Art Retro_19
+  - first:
+      213: -546364170667715800
+    second: Game Over em Pixel Art Retro_20
+  - first:
+      213: -4951183725902127329
+    second: Game Over em Pixel Art Retro_21
+  - first:
+      213: 8719348726032699713
+    second: Game Over em Pixel Art Retro_22
+  - first:
+      213: 2826225959409954035
+    second: Game Over em Pixel Art Retro_23
+  - first:
+      213: 5788687309517310517
+    second: Game Over em Pixel Art Retro_24
+  - first:
+      213: -4085838781381264242
+    second: Game Over em Pixel Art Retro_25
+  - first:
+      213: -6354291392177683246
+    second: Game Over em Pixel Art Retro_26
+  - first:
+      213: 3053239171546263675
+    second: Game Over em Pixel Art Retro_27
+  - first:
+      213: 7573260341958764122
+    second: Game Over em Pixel Art Retro_28
+  - first:
+      213: -554757106598233730
+    second: Game Over em Pixel Art Retro_29
+  - first:
+      213: 7965032763589984053
+    second: Game Over em Pixel Art Retro_30
+  - first:
+      213: 8428323171960093171
+    second: Game Over em Pixel Art Retro_31
+  - first:
+      213: -6637863092798729167
+    second: Game Over em Pixel Art Retro_32
+  - first:
+      213: 5093996653328319857
+    second: Game Over em Pixel Art Retro_33
+  - first:
+      213: 622141618931158219
+    second: Game Over em Pixel Art Retro_34
+  - first:
+      213: 4453198973389161515
+    second: Game Over em Pixel Art Retro_35
+  - first:
+      213: 4086701712049002426
+    second: Game Over em Pixel Art Retro_36
+  - first:
+      213: -5923562711810563613
+    second: Game Over em Pixel Art Retro_37
+  - first:
+      213: 2911550679832971521
+    second: Game Over em Pixel Art Retro_38
+  - first:
+      213: 4822760356481129576
+    second: Game Over em Pixel Art Retro_39
+  - first:
+      213: 4073716074604363615
+    second: Game Over em Pixel Art Retro_40
+  - first:
+      213: 1386729753324880952
+    second: Game Over em Pixel Art Retro_41
+  - first:
+      213: 1997276403887493555
+    second: Game Over em Pixel Art Retro_42
+  - first:
+      213: -3118533011600257161
+    second: Game Over em Pixel Art Retro_43
+  - first:
+      213: -2539033201036346413
+    second: Game Over em Pixel Art Retro_44
+  - first:
+      213: -448332169024684606
+    second: Game Over em Pixel Art Retro_45
+  - first:
+      213: 2064034351408485591
+    second: Game Over em Pixel Art Retro_46
+  - first:
+      213: -659908628309211
+    second: Game Over em Pixel Art Retro_47
+  - first:
+      213: 9185309960697166131
+    second: Game Over em Pixel Art Retro_48
+  - first:
+      213: -9163821750856411563
+    second: Game Over em Pixel Art Retro_49
+  - first:
+      213: 5856363776924487810
+    second: Game Over em Pixel Art Retro_50
+  - first:
+      213: 695056643621479670
+    second: Game Over em Pixel Art Retro_51
+  - first:
+      213: 6384934421618125766
+    second: Game Over em Pixel Art Retro_52
+  - first:
+      213: -4332565871783452279
+    second: Game Over em Pixel Art Retro_53
+  - first:
+      213: 485584444290436469
+    second: Game Over em Pixel Art Retro_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 562
+        width: 347
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870ec18ba9db2a6f0800000000000000
+      internalID: -674768521940639624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 703
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90733125a9b72eb0800000000000000
+      internalID: -4744619563533766498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_2
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 582
+        width: 123
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f457d2544f52ef0800000000000000
+      internalID: -133432035984978157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_3
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 610
+        width: 72
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ec5e1ad1e67ba20800000000000000
+      internalID: 3078049943880322618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_4
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 626
+        width: 158
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f76cf81ae759030800000000000000
+      internalID: 3500843517717413679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_5
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 562
+        width: 116
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a527f1449e455f7c0800000000000000
+      internalID: -4038228130020756902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 616
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bd406001ac2dab0800000000000000
+      internalID: -4984699667376448630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_7
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 611
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bf43fa24553f0e0800000000000000
+      internalID: -2237350844977317088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_8
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 578
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548c9ee8c4bf6bd90800000000000000
+      internalID: -7082197057759754171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_9
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 610
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fc618519b3d2ad0800000000000000
+      internalID: -2725456704055095446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_10
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 614
+        width: 74
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b94f9d8fd26189d0800000000000000
+      internalID: -2773827183190259273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_11
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 638
+        width: 14
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77450e83abd558d80800000000000000
+      internalID: -8249084088059669385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_12
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 568
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ed7445df53fa860800000000000000
+      internalID: 7543307263025864289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_13
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 612
+        width: 98
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4c22336ac21e540800000000000000
+      internalID: 5035354950711035061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_14
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 618
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77281561a5880670800000000000000
+      internalID: 8505194824521492351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_15
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 598
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5382f4927a1ed640800000000000000
+      internalID: 5106548106912236382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_16
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 604
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a3c7acd0b848620800000000000000
+      internalID: 2775496161715042964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_17
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 556
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224136fb48f67710800000000000000
+      internalID: 1690811715260858922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_18
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 590
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb5126cfd85092a0800000000000000
+      internalID: -6732783724793865232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_19
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 596
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69851ed8720b78ec0800000000000000
+      internalID: -3564686896109889386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_20
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 578
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82399597eacea68f0800000000000000
+      internalID: -546364170667715800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_21
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 596
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f98ef32acd94bb0800000000000000
+      internalID: -4951183725902127329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 578
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1411fef1879510970800000000000000
+      internalID: 8719348726032699713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_23
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 594
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc2e9d3985c83720800000000000000
+      internalID: 2826225959409954035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_24
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a479f207c855050800000000000000
+      internalID: 5788687309517310517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_25
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 586
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c314aa64f2c47c0800000000000000
+      internalID: -4085838781381264242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_26
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 580
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d44de135a501d7a0800000000000000
+      internalID: -6354291392177683246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_27
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 578
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70b25a89d84f5a20800000000000000
+      internalID: 3053239171546263675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_28
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 1009
+        height: 697
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56610af720a91960800000000000000
+      internalID: 7573260341958764122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_29
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 580
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79b69cc95b1d48f0800000000000000
+      internalID: -554757106598233730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_30
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 618
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ff022191b798e60800000000000000
+      internalID: 7965032763589984053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_31
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 587
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9ffdc054b67f470800000000000000
+      internalID: 8428323171960093171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_32
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 610
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1345e0e9fa291e3a0800000000000000
+      internalID: -6637863092798729167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_33
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 610
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175c9a097f281b640800000000000000
+      internalID: 5093996653328319857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_34
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 614
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccc064918a42a800800000000000000
+      internalID: 622141618931158219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_35
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 617
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24cefa4fd0fccd30800000000000000
+      internalID: 4453198973389161515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_36
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 612
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab759a90e81e6b830800000000000000
+      internalID: 4086701712049002426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_37
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 626
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e128c519174bcda0800000000000000
+      internalID: -5923562711810563613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_38
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 596
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109cdf0dae7e76820800000000000000
+      internalID: 2911550679832971521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1097
+        height: 556
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cd4ecfdf2ede240800000000000000
+      internalID: 4822760356481129576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_40
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 160
+        width: 80
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f7796bf2fb88830800000000000000
+      internalID: 4073716074604363615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_41
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 95
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834056a0d57ae3310800000000000000
+      internalID: 1386729753324880952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_42
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 95
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1dbfbae40c7bb10800000000000000
+      internalID: 1997276403887493555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_43
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fcc37afbeb8b4d0800000000000000
+      internalID: -3118533011600257161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_44
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 81
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db3e4b81ca83ccd0800000000000000
+      internalID: -2539033201036346413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_45
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 75
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd37e3844437c9f0800000000000000
+      internalID: -448332169024684606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_46
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 83
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d418ef8e4ce4ac10800000000000000
+      internalID: 2064034351408485591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_47
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 63
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b10ac01d7adfff0800000000000000
+      internalID: -659908628309211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_48
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 67
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339363f4eb6c87f70800000000000000
+      internalID: 9185309960697166131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_49
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 81
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556943b6ba093d080800000000000000
+      internalID: -9163821750856411563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_50
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 73
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2809c07a3dbf54150800000000000000
+      internalID: 5856363776924487810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_51
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 79
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f465d5b55655a900800000000000000
+      internalID: 695056643621479670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_52
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 63
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb66b21708db9850800000000000000
+      internalID: 6384934421618125766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_53
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981ed566b42afd3c0800000000000000
+      internalID: -4332565871783452279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Over em Pixel Art Retro_54
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d0366ba742db600800000000000000
+      internalID: 485584444290436469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Game Over em Pixel Art Retro_0: -674768521940639624
+      Game Over em Pixel Art Retro_1: -4744619563533766498
+      Game Over em Pixel Art Retro_10: -2773827183190259273
+      Game Over em Pixel Art Retro_11: -8249084088059669385
+      Game Over em Pixel Art Retro_12: 7543307263025864289
+      Game Over em Pixel Art Retro_13: 5035354950711035061
+      Game Over em Pixel Art Retro_14: 8505194824521492351
+      Game Over em Pixel Art Retro_15: 5106548106912236382
+      Game Over em Pixel Art Retro_16: 2775496161715042964
+      Game Over em Pixel Art Retro_17: 1690811715260858922
+      Game Over em Pixel Art Retro_18: -6732783724793865232
+      Game Over em Pixel Art Retro_19: -3564686896109889386
+      Game Over em Pixel Art Retro_2: -133432035984978157
+      Game Over em Pixel Art Retro_20: -546364170667715800
+      Game Over em Pixel Art Retro_21: -4951183725902127329
+      Game Over em Pixel Art Retro_22: 8719348726032699713
+      Game Over em Pixel Art Retro_23: 2826225959409954035
+      Game Over em Pixel Art Retro_24: 5788687309517310517
+      Game Over em Pixel Art Retro_25: -4085838781381264242
+      Game Over em Pixel Art Retro_26: -6354291392177683246
+      Game Over em Pixel Art Retro_27: 3053239171546263675
+      Game Over em Pixel Art Retro_28: 7573260341958764122
+      Game Over em Pixel Art Retro_29: -554757106598233730
+      Game Over em Pixel Art Retro_3: 3078049943880322618
+      Game Over em Pixel Art Retro_30: 7965032763589984053
+      Game Over em Pixel Art Retro_31: 8428323171960093171
+      Game Over em Pixel Art Retro_32: -6637863092798729167
+      Game Over em Pixel Art Retro_33: 5093996653328319857
+      Game Over em Pixel Art Retro_34: 622141618931158219
+      Game Over em Pixel Art Retro_35: 4453198973389161515
+      Game Over em Pixel Art Retro_36: 4086701712049002426
+      Game Over em Pixel Art Retro_37: -5923562711810563613
+      Game Over em Pixel Art Retro_38: 2911550679832971521
+      Game Over em Pixel Art Retro_39: 4822760356481129576
+      Game Over em Pixel Art Retro_4: 3500843517717413679
+      Game Over em Pixel Art Retro_40: 4073716074604363615
+      Game Over em Pixel Art Retro_41: 1386729753324880952
+      Game Over em Pixel Art Retro_42: 1997276403887493555
+      Game Over em Pixel Art Retro_43: -3118533011600257161
+      Game Over em Pixel Art Retro_44: -2539033201036346413
+      Game Over em Pixel Art Retro_45: -448332169024684606
+      Game Over em Pixel Art Retro_46: 2064034351408485591
+      Game Over em Pixel Art Retro_47: -659908628309211
+      Game Over em Pixel Art Retro_48: 9185309960697166131
+      Game Over em Pixel Art Retro_49: -9163821750856411563
+      Game Over em Pixel Art Retro_5: -4038228130020756902
+      Game Over em Pixel Art Retro_50: 5856363776924487810
+      Game Over em Pixel Art Retro_51: 695056643621479670
+      Game Over em Pixel Art Retro_52: 6384934421618125766
+      Game Over em Pixel Art Retro_53: -4332565871783452279
+      Game Over em Pixel Art Retro_54: 485584444290436469
+      Game Over em Pixel Art Retro_6: -4984699667376448630
+      Game Over em Pixel Art Retro_7: -2237350844977317088
+      Game Over em Pixel Art Retro_8: -7082197057759754171
+      Game Over em Pixel Art Retro_9: -2725456704055095446
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -2,10 +2,15 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Controla reinício, progressão, vitória e derrota.
+/// Controla reinício, progressão, vitória e derrota de uma fase.
 ///
+/// Coloque este componente em um objeto de cada fase (TITULO_DA_FASE_1 a _4).
 /// O objetivo final continua chamando VencerFase().
 /// Inimigos e zonas de morte continuam chamando DerrotarJogador().
+///
+/// Fluxo ao vencer:
+///   fases 1 a 3 -> cena Vitoria (botão PRÓXIMA FASE)
+///   fase 4      -> cena Vitoria_Final (somente o botão MENU PRINCIPAL)
 /// </summary>
 public class GerenciadorJogo2D : MonoBehaviour
 {
@@ -14,20 +19,6 @@ public class GerenciadorJogo2D : MonoBehaviour
     /// </summary>
     public static GerenciadorJogo2D Instancia { get; private set; }
 
-    [Header("Fluxo entre cenas")]
-
-    [SerializeField]
-    [Tooltip("Cena carregada ao concluir esta fase. Deixe vazio na última fase para abrir a tela de vitória.")]
-    private string proximaCena;
-
-    [SerializeField]
-    [Tooltip("Cena aberta quando a última fase é concluída.")]
-    private string cenaVitoria = "Vitoria";
-
-    [SerializeField]
-    [Tooltip("Cena aberta quando o jogador é derrotado.")]
-    private string cenaDerrota = "Derrota";
-
     // Impede que vitória e derrota sejam processadas mais de uma vez.
     private bool _faseFinalizada;
 
@@ -35,7 +26,8 @@ public class GerenciadorJogo2D : MonoBehaviour
     private bool _carregandoCena;
 
     /// <summary>
-    /// Mantém apenas um gerenciador ativo na cena.
+    /// Mantém apenas um gerenciador ativo na cena e descobre
+    /// o número da fase pelo nome da cena (TITULO_DA_FASE_N).
     /// </summary>
     private void Awake()
     {
@@ -46,6 +38,7 @@ public class GerenciadorJogo2D : MonoBehaviour
         }
 
         Instancia = this;
+        ProgressoJogo2D.AtualizarPelaCena(SceneManager.GetActiveScene().name);
     }
 
     /// <summary>
@@ -83,15 +76,14 @@ public class GerenciadorJogo2D : MonoBehaviour
             return;
         }
 
-        if (CarregarCena(cenaDerrota))
+        if (CarregarCena(ProgressoJogo2D.CenaDerrota))
         {
             _faseFinalizada = true;
         }
     }
 
     /// <summary>
-    /// Abre a próxima fase. Se Proxima Cena estiver vazia,
-    /// abre a cena de vitória.
+    /// Abre a tela de vitória. Na última fase abre a Vitoria_Final.
     /// </summary>
     public void VencerFase()
     {
@@ -100,9 +92,9 @@ public class GerenciadorJogo2D : MonoBehaviour
             return;
         }
 
-        string destino = string.IsNullOrWhiteSpace(proximaCena)
-            ? cenaVitoria
-            : proximaCena;
+        string destino = ProgressoJogo2D.EhUltimaFase
+            ? ProgressoJogo2D.CenaVitoriaFinal
+            : ProgressoJogo2D.CenaVitoria;
 
         if (CarregarCena(destino))
         {

@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 1db2470645c3d944b8bcc90fdf85813b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5058098550332408415
+    second: xico-walk_0
+  - first:
+      213: -1293091767956840981
+    second: xico-walk_1
+  - first:
+      213: 6599382415096748651
+    second: xico-walk_2
+  - first:
+      213: 6455629055454653473
+    second: xico-walk_3
+  - first:
+      213: -4645626754341513174
+    second: xico-walk_4
+  - first:
+      213: -6014374766953623200
+    second: xico-walk_5
+  - first:
+      213: 1003516368202815146
+    second: xico-walk_6
+  - first:
+      213: 6157067653596785945
+    second: xico-walk_7
+  - first:
+      213: 1115597538407352931
+    second: xico-walk_8
+  - first:
+      213: 1948334503498792408
+    second: xico-walk_9
+  - first:
+      213: 1482355036816001114
+    second: xico-walk_10
+  - first:
+      213: 6917754908582841421
+    second: xico-walk_11
+  - first:
+      213: 5002121294653440328
+    second: xico-walk_12
+  - first:
+      213: 2156425440217079331
+    second: xico-walk_13
+  - first:
+      213: -3608656510041155997
+    second: xico-walk_14
+  - first:
+      213: 5096866160275160526
+    second: xico-walk_15
+  - first:
+      213: 2268773476625462443
+    second: xico-walk_16
+  - first:
+      213: -7827999150252133463
+    second: xico-walk_17
+  - first:
+      213: -3880025810270519884
+    second: xico-walk_18
+  - first:
+      213: -1229482764436783183
+    second: xico-walk_19
+  - first:
+      213: 6031370147414286653
+    second: xico-walk_20
+  - first:
+      213: 2362714972584101008
+    second: xico-walk_21
+  - first:
+      213: -7349169833104503958
+    second: xico-walk_22
+  - first:
+      213: -111488073247867551
+    second: xico-walk_23
+  - first:
+      213: 3665564864290050652
+    second: xico-walk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 55
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: xico-walk_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 1046
+        width: 107
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f524b7325d9f13640800000000000000
+      internalID: 5058098550332408415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_1
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1046
+        width: 104
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed53fc53e30e0ee0800000000000000
+      internalID: -1293091767956840981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_2
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1047
+        width: 112
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a1dcc6757b59b50800000000000000
+      internalID: 6599382415096748651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_3
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1049
+        width: 138
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ca01c2c60079950800000000000000
+      internalID: 6455629055454653473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_4
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1046
+        width: 155
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a285c6c941b678fb0800000000000000
+      internalID: -4645626754341513174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 789
+        width: 156
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06118a5d306a88ca0800000000000000
+      internalID: -6014374766953623200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_6
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 790
+        width: 135
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6d40de1d43ded00800000000000000
+      internalID: 1003516368202815146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_7
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 789
+        width: 106
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d2faec86c427550800000000000000
+      internalID: 6157067653596785945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_8
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 789
+        width: 105
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a021dec066b7f00800000000000000
+      internalID: 1115597538407352931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 789
+        width: 129
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddbea088efd90b10800000000000000
+      internalID: 1948334503498792408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 534
+        width: 149
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58cd685d02629410800000000000000
+      internalID: 1482355036816001114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_11
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 535
+        width: 147
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c8b41007dc00060800000000000000
+      internalID: 6917754908582841421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_12
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 534
+        width: 124
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8414c3ba0da1b6540800000000000000
+      internalID: 5002121294653440328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_13
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 534
+        width: 112
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e11cc33892ded10800000000000000
+      internalID: 2156425440217079331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 535
+        width: 105
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366989a060a7bedc0800000000000000
+      internalID: -3608656510041155997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_15
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 281
+        width: 121
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdf8e6b4c4bbb640800000000000000
+      internalID: 5096866160275160526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_16
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 280
+        width: 145
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4b61ed47d4c7f10800000000000000
+      internalID: 2268773476625462443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_17
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 279
+        width: 157
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a379235f3c5d5390800000000000000
+      internalID: -7827999150252133463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_18
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 277
+        width: 148
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd7a733511672ac0800000000000000
+      internalID: -3880025810270519884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_19
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 277
+        width: 121
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfb74890ffffeee0800000000000000
+      internalID: -1229482764436783183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_20
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 21
+        width: 103
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d312689813bb3b350800000000000000
+      internalID: 6031370147414286653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 21
+        width: 115
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0944f56dfbc0ac020800000000000000
+      internalID: 2362714972584101008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_22
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 22
+        width: 140
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b0acf69f0820a90800000000000000
+      internalID: -7349169833104503958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_23
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 22
+        width: 152
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d3e55203ae37ef0800000000000000
+      internalID: -111488073247867551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xico-walk_24
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 23
+        width: 138
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525925b2d3bed230800000000000000
+      internalID: 3665564864290050652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      xico-walk_0: 5058098550332408415
+      xico-walk_1: -1293091767956840981
+      xico-walk_10: 1482355036816001114
+      xico-walk_11: 6917754908582841421
+      xico-walk_12: 5002121294653440328
+      xico-walk_13: 2156425440217079331
+      xico-walk_14: -3608656510041155997
+      xico-walk_15: 5096866160275160526
+      xico-walk_16: 2268773476625462443
+      xico-walk_17: -7827999150252133463
+      xico-walk_18: -3880025810270519884
+      xico-walk_19: -1229482764436783183
+      xico-walk_2: 6599382415096748651
+      xico-walk_20: 6031370147414286653
+      xico-walk_21: 2362714972584101008
+      xico-walk_22: -7349169833104503958
+      xico-walk_23: -111488073247867551
+      xico-walk_24: 3665564864290050652
+      xico-walk_3: 6455629055454653473
+      xico-walk_4: -4645626754341513174
+      xico-walk_5: -6014374766953623200
+      xico-walk_6: 1003516368202815146
+      xico-walk_7: 6157067653596785945
+      xico-walk_8: 1115597538407352931
+      xico-walk_9: 1948334503498792408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

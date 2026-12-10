@@ -12,6 +12,12 @@ public class Inimigo : MonoBehaviour
     [Header("Perseguicao")]
     public float alcanceDeteccao = 5f;
 
+    [Header("Ataque Dash")]
+    public float tempoPreparacao = 0.5f;
+    public float velocidadeDash = 12.2f;
+    public float duracaoDash = 0.3f;
+    public float intervaloEntreDash = 3f;
+
     [Header("Ataque por contato")]
     public float intervaloDano = 1.5f;
 
@@ -34,9 +40,14 @@ public class Inimigo : MonoBehaviour
 
     private int frameAtual;
 
-    private bool perseguindo;
     private bool esperando;
     private bool morto = false;
+
+    private bool preparandoDash;
+    private bool executandoDash;
+    private bool aguardandoProximoDash;
+
+    private float direcaoDash;
 
     void Start()
     {
@@ -94,9 +105,32 @@ public class Inimigo : MonoBehaviour
             jogador.position
         );
 
-        perseguindo = distancia <= alcanceDeteccao;
+        if (aguardandoProximoDash)
+        {
+            if (distancia > alcanceDeteccao)
+            {
+                aguardandoProximoDash = false;
+                EscolherDestino();
+                return;
+            }
 
-        if (!perseguindo && !esperando)
+            PerseguirJogador();
+            return;
+        }
+
+        if (distancia <= alcanceDeteccao &&
+            !preparandoDash &&
+            !executandoDash &&
+            !esperando)
+        {
+            StartCoroutine(CicloDeAtaque());
+            return;
+        }
+
+        if (distancia > alcanceDeteccao &&
+            !preparandoDash &&
+            !executandoDash &&
+            !esperando)
         {
             if (Mathf.Abs(transform.position.x - destinoX) < 0.1f)
             {
@@ -105,33 +139,144 @@ public class Inimigo : MonoBehaviour
         }
     }
 
-    void Movimentar()
+    IEnumerator CicloDeAtaque()
     {
-        if (perseguindo && jogador != null)
+        while (!morto && jogador != null)
         {
+            float distancia = Vector2.Distance(
+                transform.position,
+                jogador.position
+            );
+
+            if (distancia > alcanceDeteccao)
+                break;
+
+            preparandoDash = true;
+
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+
             float diferencaX =
                 jogador.position.x - transform.position.x;
 
+            direcaoDash = Mathf.Sign(diferencaX);
+
+            if (direcaoDash == 0)
+                direcaoDash = spriteRenderer.flipX ? -1f : 1f;
+
+            spriteRenderer.flipX = direcaoDash < 0;
+
+            yield return new WaitForSeconds(tempoPreparacao);
+
+            if (morto || jogador == null)
+                yield break;
+
+            distancia = Vector2.Distance(
+                transform.position,
+                jogador.position
+            );
+
+            if (distancia > alcanceDeteccao)
+                break;
+
+            preparandoDash = false;
+            executandoDash = true;
+
+            rb.linearVelocity = new Vector2(
+                direcaoDash * velocidadeDash,
+                rb.linearVelocity.y
+            );
+
+            yield return new WaitForSeconds(duracaoDash);
+
+            if (morto)
+                yield break;
+
+            executandoDash = false;
+
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+
+            aguardandoProximoDash = true;
+
+            yield return new WaitForSeconds(intervaloEntreDash);
+
+            if (jogador == null)
+                break;
+
+            distancia = Vector2.Distance(
+                transform.position,
+                jogador.position
+            );
+
+            if (distancia > alcanceDeteccao)
+            {
+                aguardandoProximoDash = false;
+                break;
+            }
+
+            aguardandoProximoDash = false;
+        }
+
+        preparandoDash = false;
+        executandoDash = false;
+        aguardandoProximoDash = false;
+
+        if (!morto)
+            EscolherDestino();
+    }
+
+    void PerseguirJogador()
+    {
+        if (jogador == null)
+            return;
+
+        float diferencaX =
+            jogador.position.x - transform.position.x;
+
+        if (Mathf.Abs(diferencaX) > 0.1f)
+        {
             float direcao = Mathf.Sign(diferencaX);
 
-            if (Mathf.Abs(diferencaX) > 0.1f)
-            {
-                rb.linearVelocity = new Vector2(
-                    direcao * velocidade,
-                    rb.linearVelocity.y
-                );
+            rb.linearVelocity = new Vector2(
+                direcao * velocidade,
+                rb.linearVelocity.y
+            );
 
-                spriteRenderer.flipX = direcao < 0;
-            }
-            else
-            {
-                rb.linearVelocity = new Vector2(
-                    0f,
-                    rb.linearVelocity.y
-                );
-            }
+            spriteRenderer.flipX = direcao < 0;
         }
-        else if (!esperando)
+        else
+        {
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+        }
+    }
+
+    void Movimentar()
+    {
+        if (preparandoDash)
+        {
+            rb.linearVelocity = new Vector2(
+                0f,
+                rb.linearVelocity.y
+            );
+
+            return;
+        }
+
+        if (executandoDash)
+            return;
+
+        if (aguardandoProximoDash)
+            return;
+
+        if (!esperando)
         {
             float diferencaX =
                 destinoX - transform.position.x;
@@ -189,10 +334,9 @@ public class Inimigo : MonoBehaviour
         if (frames == null || frames.Length == 0)
             return;
 
-        // Verifica se o inimigo esta andando.
-        bool estaAndando = Mathf.Abs(rb.linearVelocity.x) > 0.1f;
+        bool estaAndando =
+            Mathf.Abs(rb.linearVelocity.x) > 0.1f;
 
-        // Se estiver parado, mostra o primeiro frame.
         if (!estaAndando)
         {
             frameAtual = 0;
@@ -201,7 +345,6 @@ public class Inimigo : MonoBehaviour
             return;
         }
 
-        // Se estiver andando, reproduz a animacao.
         temporizadorAnimacao += Time.deltaTime;
 
         if (temporizadorAnimacao >= velocidadeAnimacao)
@@ -228,30 +371,24 @@ public class Inimigo : MonoBehaviour
         Rigidbody2D rbPlayer =
             collision.gameObject.GetComponent<Rigidbody2D>();
 
-        Collider2D colisorPlayer =
-            collision.collider;
-
-        Collider2D colisorInimigo =
-            GetComponent<Collider2D>();
+        Collider2D colisorPlayer = collision.collider;
+        Collider2D colisorInimigo = GetComponent<Collider2D>();
 
         if (rbPlayer == null ||
             colisorPlayer == null ||
             colisorInimigo == null)
             return;
 
-        // Verifica se o jogador esta acima da cabeca do inimigo.
         bool pisouNaCabeca =
             colisorPlayer.bounds.min.y >
             colisorInimigo.bounds.center.y;
 
-        // Se estiver caindo sobre o inimigo, derrota-o.
         if (pisouNaCabeca && rbPlayer.linearVelocity.y <= 0.1f)
         {
             DerrotarInimigo(rbPlayer);
             return;
         }
 
-        // Contato lateral: jogador recebe dano.
         if (Time.time < proximoDano)
             return;
 
@@ -261,7 +398,6 @@ public class Inimigo : MonoBehaviour
         if (vidas != null)
         {
             vidas.ReceberDano();
-
             proximoDano = Time.time + intervaloDano;
         }
     }
@@ -273,16 +409,19 @@ public class Inimigo : MonoBehaviour
 
         morto = true;
 
-        // Para a movimentacao do inimigo.
+        StopAllCoroutines();
+
         rb.linearVelocity = Vector2.zero;
 
-        // Impulsiona o jogador para cima.
+        // SOM DO PISÃO
+        if (GerenciadorAudio.Instance != null)
+            GerenciadorAudio.Instance.TocarPisaoInimigo();
+
         rbPlayer.linearVelocity = new Vector2(
             rbPlayer.linearVelocity.x,
             forcaPuloAoDerrotar
         );
 
-        // Remove o inimigo.
         Destroy(gameObject);
     }
 

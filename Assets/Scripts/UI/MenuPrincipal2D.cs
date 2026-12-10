@@ -6,21 +6,17 @@ using UnityEngine.SceneManagement;
 /// </summary>
 public class MenuPrincipal2D : MonoBehaviour
 {
-    [Header("Cenas")]
-
-    [SerializeField]
-    [Tooltip("Primeira fase aberta pelo botão Jogar.")]
-    private string primeiraFase = "TITULO DA FASE";
-
     // Evita que vários cliques iniciem carregamentos repetidos.
     private bool _carregandoCena;
 
     /// <summary>
     /// Método público conectado ao botão Jogar.
+    /// Começa o jogo direto na primeira fase.
     /// </summary>
     public void Jogar()
     {
-        CarregarCena(primeiraFase);
+        ProgressoJogo2D.DefinirFaseAtual(1);
+        CarregarCena(ProgressoJogo2D.NomeCenaFase(1));
     }
 
     /// <summary>
@@ -43,12 +39,6 @@ public class MenuPrincipal2D : MonoBehaviour
     {
         if (_carregandoCena)
         {
-            return;
-        }
-
-        if (string.IsNullOrWhiteSpace(nomeCena))
-        {
-            Debug.LogError("MenuPrincipal2D: o nome da primeira fase está vazio.");
             return;
         }
 
